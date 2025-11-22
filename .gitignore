@@ -1,47 +1,70 @@
+###################################################
+### Java / Spring Boot / Maven Git Ignore File ###
+###################################################
+
+### Maven ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Avoid tracking Maven release artifacts
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
 ### Java ###
 *.class
 *.jar
 *.war
 *.ear
-hs_err_pid*
 
-### Maven ###
-target/
-!.mvn/wrapper/maven-wrapper.jar
-.mvn/timing.properties
-.settings/
-dependency-reduced-pom.xml
-
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+### Logs ###
+*.log
+logs/
+*.out
 
 ### IntelliJ IDEA ###
 .idea/
-*.iws
 *.iml
 *.ipr
-out/
+*.iws
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# IntelliJ plugin files
+out/
 
 ### VS Code ###
 .vscode/
 
-### Environment / Secrets ###
+### macOS ###
+.DS_Store
+*/.DS_Store
+
+### Windows ###
+Thumbs.db
+
+### Spring Boot ###
+# Exclude generated configuration files
+application-*.yml
+application-*.properties
+
+# Exclude local environment variable files
 .env
-.application-*.yml
-.application-*.properties
+
+### Node (ONLY if your project contains frontend) ###
+node_modules/
+dist/
+
+### Other ###
+# Backup files
+*~
+*.bak
+
+# Temporary files
+*.tmp
+*.swp
+
+#########################################
+### END OF GITIGNORE CONFIGURATION    ###
+#########################################
